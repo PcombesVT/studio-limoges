@@ -264,6 +264,7 @@
       .breadcrumb { padding: 12px 20px; }
       section { padding: 64px 20px; }
       .residence-grid { grid-template-columns: 1fr; }
+      .dispo-grid { grid-template-columns: 1fr; }
       .avantages-grid { grid-template-columns: 1fr; }
       .tarif-table { font-size: .82rem; }
       .tarif-table th, .tarif-table td { padding: 12px 14px; }
@@ -273,6 +274,21 @@
     @media (max-width: 560px) {
       .cta-buttons { flex-direction: column; }
     }
+    /* ── Studios disponibles (bloc inventaire) ── */
+    .dispo-section { background: var(--terracotta-pale); }
+    .dispo-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 36px; }
+    .dispo-card { display: flex; flex-direction: column; background: var(--warm-white); border: 1px solid var(--border); border-radius: var(--radius); padding: 22px; text-decoration: none; color: var(--text); transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+    .dispo-card:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(219,46,119,.14); border-color: var(--terracotta); }
+    .dispo-card-pill { align-self: flex-start; font-family: 'Schibsted Grotesk', sans-serif; font-size: .64rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--terracotta); background: var(--terracotta-pale); padding: 5px 10px; border-radius: 100px; margin-bottom: 14px; }
+    .dispo-card-title { font-family: 'Schibsted Grotesk', sans-serif; font-size: 1.04rem; font-weight: 800; line-height: 1.25; margin-bottom: 8px; }
+    .dispo-card-zone { font-size: .86rem; color: var(--muted); line-height: 1.5; flex-grow: 1; }
+    .dispo-card-cta { font-family: 'Schibsted Grotesk', sans-serif; font-size: .82rem; font-weight: 700; color: var(--terracotta); margin-top: 16px; }
+    .dispo-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 36px; }
+    .dispo-foot a.dispo-allcta { display: inline-flex; align-items: center; gap: 8px; font-family: 'Schibsted Grotesk', sans-serif; font-weight: 700; font-size: .95rem; text-decoration: none; padding: 14px 26px; border-radius: 100px; background: var(--terracotta); color: #fff; transition: background .2s ease; }
+    .dispo-foot a.dispo-allcta:hover { background: var(--terracotta-light); }
+    .dispo-foot a.dispo-contact { font-family: 'Schibsted Grotesk', sans-serif; font-weight: 700; font-size: .95rem; color: var(--terracotta); text-decoration: none; }
+    .dispo-foot a.dispo-contact:hover { text-decoration: underline; }
+    @media (max-width: 1040px) { .dispo-grid { grid-template-columns: repeat(2, 1fr); } }
   </style>
 </head>
 <body>
@@ -346,6 +362,82 @@
 </div>
 
 <main>
+
+<!-- ── STUDIOS DISPONIBLES (inventaire) ── -->
+<section id="disponibles" class="dispo-section">
+  <div class="section-inner">
+    <div class="section-tag reveal">Disponibilités</div>
+    <h2 class="reveal">Studios à louer actuellement<br />disponibles à Limoges</h2>
+    <p class="section-sub reveal">
+      Une sélection de studios et petits appartements (T1) actuellement proposés à la location par Begip à Limoges. Les disponibilités évoluent chaque semaine — contactez l'agence pour une visite ou consultez l'ensemble de l'offre.
+    </p>
+
+    <div class="dispo-grid">
+
+      <a href="studio-place-manigne-limoges" class="dispo-card reveal">
+        <span class="dispo-card-pill">Studio · 19 m²</span>
+        <div class="dispo-card-title">Studio — Place Manigne</div>
+        <div class="dispo-card-zone">Centre-ville, proche Fac de Droit — immeuble sécurisé Vigik.</div>
+        <div class="dispo-card-cta">Voir l'annonce →</div>
+      </a>
+
+      <a href="studio-place-des-carmes-limoges" class="dispo-card reveal">
+        <span class="dispo-card-pill">Studio · 17 m²</span>
+        <div class="dispo-card-title">Studio — Place des Carmes</div>
+        <div class="dispo-card-zone">Hyper-centre de Limoges, proche facs et commerces.</div>
+        <div class="dispo-card-cta">Voir l'annonce →</div>
+      </a>
+
+      <a href="studio-neuf-montjovis-limoges" class="dispo-card reveal">
+        <span class="dispo-card-pill">Studio · 26 m²</span>
+        <div class="dispo-card-title">Studio neuf — Avenue Montjovis</div>
+        <div class="dispo-card-zone">Logement récent, proche centre-ville et campus.</div>
+        <div class="dispo-card-cta">Voir l'annonce →</div>
+      </a>
+
+      <a href="studio-meuble-georges-dumas-limoges" class="dispo-card reveal">
+        <span class="dispo-card-pill">Studio meublé · 20 m²</span>
+        <div class="dispo-card-title">Studio meublé — Av. Georges Dumas</div>
+        <div class="dispo-card-zone">Meublé, installation immédiate, secteur gare / centre.</div>
+        <div class="dispo-card-cta">Voir l'annonce →</div>
+      </a>
+
+      <a href="t1-gare-benedictins-limoges" class="dispo-card reveal">
+        <span class="dispo-card-pill">T1 · 22 m²</span>
+        <div class="dispo-card-title">T1 — Gare des Bénédictins</div>
+        <div class="dispo-card-zone">Quartier gare, avec ascenseur, proche centre.</div>
+        <div class="dispo-card-cta">Voir l'annonce →</div>
+      </a>
+
+      <a href="t1-elie-berthet-limoges" class="dispo-card reveal">
+        <span class="dispo-card-pill">Grand T1 · 40 m²</span>
+        <div class="dispo-card-title">Grand T1 — Rue Elie Berthet</div>
+        <div class="dispo-card-zone">Grande surface, proche centre-ville de Limoges.</div>
+        <div class="dispo-card-cta">Voir l'annonce →</div>
+      </a>
+
+      <a href="t1-duplex-francois-perrin-limoges" class="dispo-card reveal">
+        <span class="dispo-card-pill">T1 duplex · 24 m²</span>
+        <div class="dispo-card-title">T1 duplex — Rue François Perrin</div>
+        <div class="dispo-card-zone">Duplex atypique, secteur proche des facultés.</div>
+        <div class="dispo-card-cta">Voir l'annonce →</div>
+      </a>
+
+      <a href="t1-banc-leger-limoges" class="dispo-card reveal">
+        <span class="dispo-card-pill">T1 · 20 m²</span>
+        <div class="dispo-card-title">T1 — Rue Banc Léger</div>
+        <div class="dispo-card-zone">L'un des loyers les plus abordables du réseau.</div>
+        <div class="dispo-card-cta">Voir l'annonce →</div>
+      </a>
+
+    </div>
+
+    <div class="dispo-foot reveal">
+      <a href="/#studios" class="dispo-allcta">Voir tous les studios disponibles →</a>
+      <a href="/#contact" class="dispo-contact">Demander une visite</a>
+    </div>
+  </div>
+</section>
 
 <!-- ── STUDIO PAR QUARTIER ── -->
 <section id="quartiers">
